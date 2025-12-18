@@ -1,0 +1,56 @@
+.calendar-header {
+    height: 50vh;
+    background: linear-gradient(45deg, #1a1a1a 0%, #000000 100%);
+    position: relative;
+    margin-top: 0;
+    border-bottom: 4px solid #e10600;
+}
+
+.header-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.3) 0%, #000000 100%);
+}
+
+.race-flag {
+    width: 30px;
+    height: auto;
+    border-radius: 3px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.5);
+    object-fit: cover;
+}
+
+
+.fw-black {
+    font-weight: 900;
+}
+
+.race-card {
+    transition: transform 0.2s, border-color 0.2s;
+    background-color: #121212 !important; 
+}
+
+.race-card:hover {
+    transform: translateX(10px); 
+    border-color: #e10600 !important; 
+}
+
+.race-date {
+    min-width: 80px;
+}
+
+.contact-section {
+    background-color: #050505;
+    border-top: 1px solid #222;
+}
+
+.map-container iframe {
+    filter: invert(90%) hue-rotate(180deg) grayscale(20%) contrast(1.2); 
+}
+
+.map-container {
+    background-color: #1a1a1a;
+}

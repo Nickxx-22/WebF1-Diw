@@ -1,0 +1,160 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: 'Titillium Web', -apple-system, sans-serif;
+    background-color: #000000;
+    color: #ffffff;
+    overflow-x: hidden;
+}
+
+.custom-nav {
+    background-color: #000000;
+    border-bottom: 2px solid #1f1f1f;
+    padding: 1rem 0;
+    transition: all 0.3s ease;
+}
+.navbar-brand img { transition: transform 0.3s ease; }
+.navbar-brand:hover img { transform: scale(1.05); }
+.custom-nav .btn { letter-spacing: 1px; font-size: 0.9rem; border-radius: 4px; }
+.custom-nav .btn-danger { background-color: #e10600; border-color: #e10600; }
+.custom-nav .btn-outline-light:hover { background-color: #ffffff; color: #000000; }
+
+.fw-black { font-weight: 900; }
+
+
+.driver-card {
+    border-radius: 12px;
+    overflow: hidden; 
+    position: relative;
+    height: 240px; 
+    border: none;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.driver-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.5);
+    z-index: 10;
+}
+
+.driver-info {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    z-index: 2; 
+    color: #fff; 
+}
+
+.driver-name-group {
+    display: flex;
+    flex-direction: column;
+    line-height: 1;
+}
+
+.d-first {
+    font-size: 1rem;
+    font-weight: 400;
+    opacity: 0.9;
+}
+
+.d-last {
+    font-size: 1.8rem;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+
+.d-meta {
+    margin-top: 10px;
+}
+
+.d-team-label {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    opacity: 0.8;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.d-number {
+    font-size: 3.5rem;
+    font-weight: 900;
+    line-height: 0.8;
+    margin: 0;
+    text-shadow: 2px 2px 0 rgba(0,0,0,0.1); 
+}
+
+.d-flag {
+    width: 30px;
+    height: auto;
+    border-radius: 4px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.4);
+    margin-top: auto; 
+}
+
+.driver-img-container {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 65%;
+    height: 95%;
+    z-index: 1;
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-end;
+    pointer-events: none; 
+}
+
+.driver-img-container img {
+    height: 100%;
+    width: auto;
+    object-fit: contain;
+    filter: drop-shadow(-10px 5px 15px rgba(0,0,0,0.4)); 
+    transition: transform 0.3s ease;
+}
+
+.driver-card:hover .driver-img-container img {
+    transform: scale(1.05);
+}
+
+.card-mclaren { background: linear-gradient(135deg, #ff8000 0%, #ff5e00 100%); }
+.card-redbull { background: linear-gradient(135deg, #061D42 0%, #001a3d 100%); }
+.card-ferrari { background: linear-gradient(135deg, #e10600 0%, #a60500 100%); }
+.card-aston { background: linear-gradient(135deg, #006f62 0%, #00332d 100%); }
+.card-alpine { background: linear-gradient(135deg, #0093cc 0%, #fc6cb6 100%); }
+.card-williams { background: linear-gradient(135deg, #005aff 0%, #0038a8 100%); }
+.card-rb { background: linear-gradient(135deg, #1634cb 0%, #0e2185 100%); }
+
+.card-mercedes { background: linear-gradient(135deg, #27f4d2 0%, #00a19c 100%); }
+.card-sauber { background: linear-gradient(135deg, #52e252 0%, #2e8b2e 100%); }
+.card-haas { background: linear-gradient(135deg, #b6babd 0%, #e0e0e0 100%); }
+
+.card-mercedes .driver-info, 
+.card-sauber .driver-info,
+.card-haas .driver-info {
+    color: #000;
+}
+
+.card-mercedes .d-number, .card-sauber .d-number, .card-haas .d-number {
+    color: #000;
+    text-shadow: none; 
+}
+
+.site-footer { background-color: #15151e; color: #fff; font-size: 0.9rem; }
+.footer-decoration { height: 4px; background: linear-gradient(90deg, #e10600 30%, #38383f 30%); }
+.footer-heading { color: #808088; font-weight: 700; text-transform: uppercase; margin-bottom: 1.2rem; }
+.footer-nav a { color: #fff; text-decoration: none; display: block; margin-bottom: 0.5rem; transition: 0.3s; }
+.footer-nav a:hover { color: #e10600; transform: translateX(5px); }
+.social-link { color: #fff; font-size: 1.2rem; transition: 0.3s; }
+.social-link:hover { color: #e10600; }
+.grayscale-logos span { opacity: 0.5; transition: 0.3s; cursor: default; }
+.grayscale-logos:hover span { opacity: 1; }
+.newsletter-box { background: #1f1f2b; transition: 0.3s; }
+.newsletter-box:hover { border-color: #e10600 !important; transform: translateY(-3px); }

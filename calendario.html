@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calendario - F1 2025</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link href="https://fonts.googleapis.com/css2?family=Titillium+Web:ital,wght@0,400;0,700;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/calendario.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+    <nav class="navbar navbar-expand-lg fixed-top custom-nav">
+        <div class="container-fluid px-4">
+            <a class="navbar-brand" href="index.html"><img src="img/F1.png" alt="F1 Logo" height="40"></a>
+            <button class="navbar-toggler navbar-dark" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <div class="ms-auto d-flex gap-3 align-items-center">
+                    <a href="index.html" class="btn btn-outline-light fw-bold text-uppercase">Inicio</a>
+                    <a href="equipos.html" class="btn btn-outline-light fw-bold text-uppercase">Equipos</a>
+                    <a href="pilotos.html" class="btn btn-outline-light fw-bold text-uppercase">Pilotos</a>
+                    <a href="calendario.html" class="btn btn-danger fw-bold text-uppercase">Calendario</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="calendar-header text-center d-flex align-items-center justify-content-center">
+        <div class="container z-2 position-relative">
+            <h1 class="display-3 fw-black text-uppercase fst-italic mb-3">F1 Calendario 2025</h1>
+            <p class="lead text-light">La temporada más grande de la historia. 24 Carreras. 1 Objetivo.</p>
+        </div>
+        <div class="header-overlay"></div>
+    </header>
+
+    <main class="container py-5 flex-grow-1">
+        
+        <div class="row justify-content-center mb-5">
+            <div class="col-lg-10">
+                <div class="list-group list-group-flush bg-transparent gap-3">
+                    
+                    <div class="race-card d-flex align-items-center p-4 bg-dark rounded border border-secondary">
+                        <div class="race-date text-center pe-4 border-end border-secondary">
+                            <span class="d-block text-secondary small fw-bold">MAR</span>
+                            <span class="d-block display-5 fw-bold text-white">16</span>
+                        </div>
+                        <div class="race-info ps-4 flex-grow-1">
+                            <div class="d-flex align-items-center gap-3 mb-2">
+                                <span class="badge bg-danger rounded-1">ROUND 1</span>
+                                <img src="img/australia.png" class="race-flag" alt="AU">
+                            </div>
+                            <h3 class="h4 text-uppercase fw-bold mb-1 text-white">Australian Grand Prix</h3>
+                            <p class="text-secondary small mb-0"><i class="bi bi-geo-alt-fill me-1 text-danger"></i>Albert Park Circuit, Melbourne</p>
+                        </div>
+                        <div class="race-action d-none d-md-block">
+                            <a href="#" class="btn btn-outline-light rounded-pill btn-sm px-4">Info</a>
+                        </div>
+                    </div>
+
+                    <div class="race-card d-flex align-items-center p-4 bg-dark rounded border border-secondary">
+                        <div class="race-date text-center pe-4 border-end border-secondary">
+                            <span class="d-block text-secondary small fw-bold">ABR</span>
+                            <span class="d-block display-5 fw-bold text-white">06</span>
+                        </div>
+                        <div class="race-info ps-4 flex-grow-1">
+                            <div class="d-flex align-items-center gap-3 mb-2">
+                                <span class="badge bg-secondary rounded-1">ROUND 3</span>
+                                <img src="img/japon.png" class="race-flag" alt="JP">
+                            </div>
+                            <h3 class="h4 text-uppercase fw-bold mb-1 text-white">Japanese Grand Prix</h3>
+                            <p class="text-secondary small mb-0"><i class="bi bi-geo-alt-fill me-1 text-danger"></i>Suzuka International Racing Course</p>
+                        </div>
+                        <div class="race-action d-none d-md-block">
+                            <a href="#" class="btn btn-outline-light rounded-pill btn-sm px-4">Info</a>
+                        </div>
+                    </div>
+
+                    <div class="race-card d-flex align-items-center p-4 bg-dark rounded border border-secondary">
+                        <div class="race-date text-center pe-4 border-end border-secondary">
+                            <span class="d-block text-secondary small fw-bold">MAY</span>
+                            <span class="d-block display-5 fw-bold text-white">25</span>
+                        </div>
+                        <div class="race-info ps-4 flex-grow-1">
+                            <div class="d-flex align-items-center gap-3 mb-2">
+                                <span class="badge bg-secondary rounded-1">ROUND 8</span>
+                                <img src="img/monaco.png" class="race-flag" alt="MC">
+                            </div>
+                            <h3 class="h4 text-uppercase fw-bold mb-1 text-white">Monaco Grand Prix</h3>
+                            <p class="text-secondary small mb-0"><i class="bi bi-geo-alt-fill me-1 text-danger"></i>Circuit de Monaco</p>
+                        </div>
+                        <div class="race-action d-none d-md-block">
+                            <a href="#" class="btn btn-outline-light rounded-pill btn-sm px-4">Info</a>
+                        </div>
+                    </div>
+
+                    <div class="race-card d-flex align-items-center p-4 bg-dark rounded border border-secondary">
+                        <div class="race-date text-center pe-4 border-end border-secondary">
+                            <span class="d-block text-secondary small fw-bold">JUN</span>
+                            <span class="d-block display-5 fw-bold text-white">01</span>
+                        </div>
+                        <div class="race-info ps-4 flex-grow-1">
+                            <div class="d-flex align-items-center gap-3 mb-2">
+                                <span class="badge bg-secondary rounded-1">ROUND 9</span>
+                                <img src="img/españa.png" class="race-flag" alt="ES">
+                            </div>
+                            <h3 class="h4 text-uppercase fw-bold mb-1 text-white">Spanish Grand Prix</h3>
+                            <p class="text-secondary small mb-0"><i class="bi bi-geo-alt-fill me-1 text-danger"></i>Circuit de Barcelona-Catalunya</p>
+                        </div>
+                        <div class="race-action d-none d-md-block">
+                            <a href="#" class="btn btn-outline-light rounded-pill btn-sm px-4">Info</a>
+                        </div>
+                    </div>
+
+                    <div class="race-card d-flex align-items-center p-4 bg-dark rounded border border-secondary">
+                        <div class="race-date text-center pe-4 border-end border-secondary">
+                            <span class="d-block text-secondary small fw-bold">JUL</span>
+                            <span class="d-block display-5 fw-bold text-white">06</span>
+                        </div>
+                        <div class="race-info ps-4 flex-grow-1">
+                            <div class="d-flex align-items-center gap-3 mb-2">
+                                <span class="badge bg-secondary rounded-1">ROUND 12</span>
+                                <img src="img/inglaterra.png" class="race-flag" alt="GB">
+                            </div>
+                            <h3 class="h4 text-uppercase fw-bold mb-1 text-white">British Grand Prix</h3>
+                            <p class="text-secondary small mb-0"><i class="bi bi-geo-alt-fill me-1 text-danger"></i>Silverstone Circuit</p>
+                        </div>
+                        <div class="race-action d-none d-md-block">
+                            <a href="#" class="btn btn-outline-light rounded-pill btn-sm px-4">Info</a>
+                        </div>
+                    </div>
+
+                    <div class="race-card d-flex align-items-center p-4 bg-dark rounded border border-secondary">
+                        <div class="race-date text-center pe-4 border-end border-secondary">
+                            <span class="d-block text-secondary small fw-bold">JUL</span>
+                            <span class="d-block display-5 fw-bold text-white">27</span>
+                        </div>
+                        <div class="race-info ps-4 flex-grow-1">
+                            <div class="d-flex align-items-center gap-3 mb-2">
+                                <span class="badge bg-secondary rounded-1">ROUND 13</span>
+                                <img src="img/belgica.png" class="race-flag" alt="BE">
+                            </div>
+                            <h3 class="h4 text-uppercase fw-bold mb-1 text-white">Belgian Grand Prix</h3>
+                            <p class="text-secondary small mb-0"><i class="bi bi-geo-alt-fill me-1 text-danger"></i>Circuit de Spa-Francorchamps</p>
+                        </div>
+                        <div class="race-action d-none d-md-block">
+                            <a href="#" class="btn btn-outline-light rounded-pill btn-sm px-4">Info</a>
+                        </div>
+                    </div>
+
+                    <div class="race-card d-flex align-items-center p-4 bg-dark rounded border border-secondary">
+                        <div class="race-date text-center pe-4 border-end border-secondary">
+                            <span class="d-block text-secondary small fw-bold">SEP</span>
+                            <span class="d-block display-5 fw-bold text-white">07</span>
+                        </div>
+                        <div class="race-info ps-4 flex-grow-1">
+                            <div class="d-flex align-items-center gap-3 mb-2">
+                                <span class="badge bg-secondary rounded-1">ROUND 16</span>
+                                <img src="img/italia.png" class="race-flag" alt="IT">
+                            </div>
+                            <h3 class="h4 text-uppercase fw-bold mb-1 text-white">Italian Grand Prix</h3>
+                            <p class="text-secondary small mb-0"><i class="bi bi-geo-alt-fill me-1 text-danger"></i>Autodromo Nazionale Monza</p>
+                        </div>
+                        <div class="race-action d-none d-md-block">
+                            <a href="#" class="btn btn-outline-light rounded-pill btn-sm px-4">Info</a>
+                        </div>
+                    </div>
+
+                    <div class="race-card d-flex align-items-center p-4 bg-dark rounded border border-secondary">
+                        <div class="race-date text-center pe-4 border-end border-secondary">
+                            <span class="d-block text-secondary small fw-bold">OCT</span>
+                            <span class="d-block display-5 fw-bold text-white">19</span>
+                        </div>
+                        <div class="race-info ps-4 flex-grow-1">
+                            <div class="d-flex align-items-center gap-3 mb-2">
+                                <span class="badge bg-secondary rounded-1">ROUND 19</span>
+                                <img src="img/eeuu.png" class="race-flag" alt="US">
+                            </div>
+                            <h3 class="h4 text-uppercase fw-bold mb-1 text-white">United States Grand Prix</h3>
+                            <p class="text-secondary small mb-0"><i class="bi bi-geo-alt-fill me-1 text-danger"></i>Circuit of The Americas</p>
+                        </div>
+                        <div class="race-action d-none d-md-block">
+                            <a href="#" class="btn btn-outline-light rounded-pill btn-sm px-4">Info</a>
+                        </div>
+                    </div>
+
+                    <div class="race-card d-flex align-items-center p-4 bg-dark rounded border border-secondary">
+                        <div class="race-date text-center pe-4 border-end border-secondary">
+                            <span class="d-block text-secondary small fw-bold">NOV</span>
+                            <span class="d-block display-5 fw-bold text-white">09</span>
+                        </div>
+                        <div class="race-info ps-4 flex-grow-1">
+                            <div class="d-flex align-items-center gap-3 mb-2">
+                                <span class="badge bg-secondary rounded-1">ROUND 21</span>
+                                <img src="img/brasil.png" class="race-flag" alt="BR">
+                            </div>
+                            <h3 class="h4 text-uppercase fw-bold mb-1 text-white">São Paulo Grand Prix</h3>
+                            <p class="text-secondary small mb-0"><i class="bi bi-geo-alt-fill me-1 text-danger"></i>Autódromo José Carlos Pace</p>
+                        </div>
+                        <div class="race-action d-none d-md-block">
+                            <a href="#" class="btn btn-outline-light rounded-pill btn-sm px-4">Info</a>
+                        </div>
+                    </div>
+
+                    <div class="race-card d-flex align-items-center p-4 bg-dark rounded border border-secondary">
+                        <div class="race-date text-center pe-4 border-end border-secondary">
+                            <span class="d-block text-secondary small fw-bold">DEC</span>
+                            <span class="d-block display-5 fw-bold text-white">07</span>
+                        </div>
+                        <div class="race-info ps-4 flex-grow-1">
+                            <div class="d-flex align-items-center gap-3 mb-2">
+                                <span class="badge bg-secondary rounded-1">ROUND 24</span>
+                                <img src="img/abu.png" class="race-flag" alt="AE">
+                            </div>
+                            <h3 class="h4 text-uppercase fw-bold mb-1 text-white">Abu Dhabi Grand Prix</h3>
+                            <p class="text-secondary small mb-0"><i class="bi bi-geo-alt-fill me-1 text-danger"></i>Yas Marina Circuit</p>
+                        </div>
+                        <div class="race-action d-none d-md-block">
+                            <a href="#" class="btn btn-outline-light rounded-pill btn-sm px-4">Info</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <section class="contact-section text-white py-5">
+            <div class="container">
+                <h2 class="display-5 fw-bold text-uppercase mb-5 text-center text-danger">Busca tu Circuito</h2>
+                
+                <div class="row g-0 rounded-4 overflow-hidden shadow-lg border border-secondary">
+                    
+                    <div class="col-lg-7 bg-black">
+                        <div class="map-container h-100">
+                            <iframe 
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2884.269752336676!2d7.419033376585325!3d43.73327494803734!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12cdc28f69c0d529%3A0x600c3b0357064438!2sCircuit%20de%20Monaco!5e0!3m2!1ses!2ses!4v1703080000000!5m2!1ses!2ses" 
+                                width="100%" 
+                                height="100%" 
+                                style="border:0; min-height: 450px;" 
+                                allowfullscreen="" 
+                                loading="lazy" 
+                                referrerpolicy="no-referrer-when-downgrade">
+                            </iframe>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-5 bg-black p-5 d-flex flex-column justify-content-center">
+                        <div class="pe-md-4">
+                            <h3 class="display-6 fw-bold mb-3 text-white fst-italic text-uppercase">
+                                Busca tu <br><span class="text-danger">Circuito</span>
+                            </h3>
+                            <hr class="border-danger opacity-100" style="width: 50px; border-width: 3px;">
+                            <p class="text-secondary fs-5 mt-4 mb-4">
+                                Explora los trazados más icónicos del mundo. Desde las calles de Mónaco hasta la noche de Las Vegas.
+                            </p>
+                            <p class="text-secondary small">
+                                <i class="bi bi-geo-alt-fill text-danger me-2"></i> Localización en tiempo real
+                            </p>
+                            
+                            <a href="#" class="btn btn-outline-light rounded-0 text-uppercase fw-bold mt-3 px-4 py-2">
+                                Ver Lista Completa
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer mt-auto">
+        <div class="footer-decoration"></div>
+
+        <div class="container pt-5 pb-4">
+            <div class="row g-4 justify-content-between">
+                
+                <div class="col-lg-3 col-md-6">
+                    <a href="#" class="d-flex align-items-center mb-4 text-decoration-none">
+                        <img src="img/F1.png" alt="F1 Logo" height="35" class="me-2">
+                    </a>
+                    
+                    <div class="app-buttons mb-4">
+                        <p class="text-secondary small fw-bold mb-2 text-uppercase">Descarga la App Oficial</p>
+                        <div class="d-flex gap-2">
+                            <button class="btn btn-outline-secondary btn-sm rounded-1 text-white d-flex align-items-center gap-2">
+                                <i class="bi bi-apple"></i> App Store
+                            </button>
+                            <button class="btn btn-outline-secondary btn-sm rounded-1 text-white d-flex align-items-center gap-2">
+                                <i class="bi bi-google-play"></i> Google Play
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="social-section">
+                        <p class="text-secondary small fw-bold mb-2 text-uppercase">Síguenos</p>
+                        <div class="d-flex gap-3">
+                            <a href="#" class="social-link"><i class="bi bi-facebook"></i></a>
+                            <a href="#" class="social-link"><i class="bi bi-twitter-x"></i></a>
+                            <a href="#" class="social-link"><i class="bi bi-instagram"></i></a>
+                            <a href="#" class="social-link"><i class="bi bi-youtube"></i></a>
+                            <a href="#" class="social-link"><i class="bi bi-tiktok"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-2 col-md-3 col-6">
+                    <h5 class="footer-heading">Competición</h5>
+                    <ul class="list-unstyled footer-nav">
+                        <li><a href="index.html">Últimas Noticias</a></li>
+                        <li><a href="calendario.html">Calendario 2025</a></li>
+                        <li><a href="pilotos.html">Pilotos</a></li>
+                        <li><a href="equipos.html">Equipos</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-2 col-md-3 col-6">
+                    <h5 class="footer-heading">Experiencias</h5>
+                    <ul class="list-unstyled footer-nav">
+                        <li><a href="#">F1 TV Pro</a></li>
+                        <li><a href="#">Entradas / Tickets</a></li>
+                        <li><a href="#">F1 Store</a></li>
+                        <li><a href="#">Paddock Club</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="partners-strip mt-5 pt-4 border-top border-secondary border-opacity-25">
+                <p class="text-center text-uppercase text-secondary fw-bold small letter-spacing mb-3">Nuestros Global Partners</p>
+                <div class="d-flex justify-content-center flex-wrap gap-4 opacity-50 grayscale-logos">
+                    <span class="h4 fw-bold text-white mb-0">ROLEX</span>
+                    <span class="h4 fw-bold text-white mb-0">PIRELLI</span>
+                    <span class="h4 fw-bold text-white mb-0">ARAMCO</span>
+                    <span class="h4 fw-bold text-white mb-0">HEINEKEN</span>
+                    <span class="h4 fw-bold text-white mb-0">DHL</span>
+                    <span class="h4 fw-bold text-white mb-0">QATAR</span>
+                    <span class="h4 fw-bold text-white mb-0">AWS</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom bg-black py-3 border-top border-secondary border-opacity-25">
+            <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+                <div class="mb-2 mb-md-0">
+                    <span class="text-secondary small">&copy; 2003-2025 Formula One World Championship Limited</span>
+                </div>
+                <div class="d-flex gap-3 text-secondary small">
+                    <a href="#" class="text-decoration-none text-secondary hover-white">Legal</a>
+                    <a href="#" class="text-decoration-none text-secondary hover-white">Privacidad</a>
+                    <a href="#" class="text-decoration-none text-secondary hover-white">Cookies</a>
+                    <a href="#" class="text-decoration-none text-secondary hover-white">Contacto</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

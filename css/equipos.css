@@ -1,0 +1,165 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+    font-family: 'Titillium Web', -apple-system, sans-serif;
+    background-color: #000000;
+    color: #ffffff;
+    overflow-x: hidden;
+}
+
+.custom-nav {
+    background-color: #000000;
+    border-bottom: 2px solid #1f1f1f;
+    padding: 1rem 0;
+    transition: all 0.3s ease;
+}
+.navbar-brand img { transition: transform 0.3s ease; }
+.navbar-brand:hover img { transform: scale(1.05); }
+.custom-nav .btn { letter-spacing: 1px; font-size: 0.9rem; border-radius: 4px; }
+.custom-nav .btn-danger { background-color: #e10600; border-color: #e10600; }
+.custom-nav .btn-outline-light:hover { background-color: #ffffff; color: #000000; }
+
+.fw-black { font-weight: 900; }
+
+.team-card {
+    border-radius: 16px;
+    overflow: hidden;      
+    position: relative;
+    height: 280px;          
+    border: none;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+    transition: transform 0.3s ease;
+}
+
+.team-card:hover {
+    transform: translateY(-5px);
+    z-index: 10;
+}
+
+.card-content {
+    position: relative;
+    z-index: 2; 
+    padding: 30px;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.team-name {
+    font-size: 2.2rem;
+    font-weight: 900;
+    color: #fff;
+    margin-bottom: 20px;
+    line-height: 1;
+    text-shadow: 0 2px 10px rgba(0,0,0,0.5);
+}
+
+.drivers-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.driver {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 1rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #fff;
+    text-shadow: 0 1px 3px rgba(0,0,0,0.5);
+}
+
+
+.driver-photo {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid rgba(255,255,255,0.8);
+    background: #222;
+}
+
+.team-logo-circle {
+    width: 65px;
+    height: 65px;
+    border: 2px solid rgba(255,255,255,0.3);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    background: rgba(0,0,0,0.1);
+}
+
+.team-logo-circle img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    filter: brightness(0) invert(1); 
+}
+
+.card-ferrari .team-logo-circle img,
+.card-redbull .team-logo-circle img,
+.card-rb .team-logo-circle img { filter: none; }
+
+.car-container {
+    position: absolute;
+    bottom: 0px;
+    right: -20px;       
+    width: 75%;         
+    z-index: 1;
+    transition: transform 0.4s ease;
+}
+
+.car-container img {
+    width: 100%;        
+    height: auto;
+    display: block;
+    filter: drop-shadow(0 10px 15px rgba(0,0,0,0.6));
+}
+
+.team-card:hover .car-container {
+    transform: scale(1.05) translateX(-10px); 
+}
+
+.card-mclaren { background: linear-gradient(135deg, #ff8000 0%, #ff5e00 100%); }
+.card-mercedes { background: linear-gradient(135deg, #27f4d2 0%, #00a19c 100%); }
+.card-redbull { background: linear-gradient(135deg, #061D42 0%, #001a3d 100%); }
+.card-ferrari { background: linear-gradient(135deg, #e10600 0%, #a60500 100%); }
+.card-aston { background: linear-gradient(135deg, #006f62 0%, #00332d 100%); }
+.card-alpine { background: linear-gradient(135deg, #0093cc 0%, #fc6cb6 100%); }
+.card-williams { background: linear-gradient(135deg, #005aff 0%, #0038a8 100%); }
+.card-rb { background: linear-gradient(135deg, #1634cb 0%, #0e2185 100%); }
+.card-sauber { background: linear-gradient(135deg, #52e252 0%, #2e8b2e 100%); }
+.card-haas { background: linear-gradient(135deg, #b6babd 0%, #e0e0e0 100%); }
+
+.card-mercedes .team-name, .card-mercedes .driver,
+.card-sauber .team-name, .card-sauber .driver,
+.card-haas .team-name, .card-haas .driver {
+    color: #000;
+    text-shadow: none;
+}
+.card-mercedes .driver-photo,
+.card-sauber .driver-photo,
+.card-haas .driver-photo { border-color: rgba(0,0,0,0.3); }
+
+.card-mercedes .team-logo-circle,
+.card-sauber .team-logo-circle,
+.card-haas .team-logo-circle { border-color: rgba(0,0,0,0.2); }
+
+.card-mercedes .team-logo-circle img,
+.card-sauber .team-logo-circle img,
+.card-haas .team-logo-circle img { filter: brightness(0); } 
+
+.site-footer { background-color: #15151e; color: #fff; font-size: 0.9rem; }
+.footer-decoration { height: 4px; background: linear-gradient(90deg, #e10600 30%, #38383f 30%); }
+.footer-heading { color: #808088; font-weight: 700; text-transform: uppercase; margin-bottom: 1.2rem; }
+.footer-nav a { color: #fff; text-decoration: none; display: block; margin-bottom: 0.5rem; transition: 0.3s; }
+.footer-nav a:hover { color: #e10600; transform: translateX(5px); }
+.social-link { color: #fff; font-size: 1.2rem; transition: 0.3s; }
+.social-link:hover { color: #e10600; }
+.grayscale-logos span { opacity: 0.5; transition: 0.3s; cursor: default; }
+.grayscale-logos:hover span { opacity: 1; }
+.newsletter-box { background: #1f1f2b; transition: 0.3s; }
+.newsletter-box:hover { border-color: #e10600 !important; transform: translateY(-3px); }
